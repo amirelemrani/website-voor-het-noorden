@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Boek direct | Het Noorden</title>
+  <title>Taxi reserveren &amp; rit aanvragen | Het Noorden</title>
+  <meta name="description" content="Vraag online een taxi, Schipholrit, zakelijke rit of zorgvervoer aan bij Het Noorden. Geef uw route en tijd door; wij bevestigen uw aanvraag." />
+  <link rel="canonical" href="https://www.pvhetnoorden.nl/boek-direct.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:site_name" content="Het Noorden" />
+  <meta property="og:title" content="Taxi reserveren &amp; rit aanvragen | Het Noorden" />
+  <meta property="og:description" content="Vraag online een taxi, Schipholrit, zakelijke rit of zorgvervoer aan bij Het Noorden. Geef uw route en tijd door; wij bevestigen uw aanvraag." />
+  <meta property="og:url" content="https://www.pvhetnoorden.nl/boek-direct.html" />
 
   <style>
     * {
@@ -350,13 +358,13 @@
       </nav>
 
       <div class="header-phone">
-        <a href="tel:+31851234567">085-1234567</a>
+        <a href="tel:+31854014408">085-4014408</a>
       </div>
     </div>
   </header>
 
   <section class="page-hero">
-    <h1>Boek direct</h1>
+    <h1>Taxi of vervoer reserveren</h1>
     <p>Vraag eenvoudig uw rit aan. Vul hieronder uw gegevens in en wij nemen zo snel mogelijk contact met u op om de boeking te bevestigen.</p>
   </section>
 
@@ -409,6 +417,7 @@
               <select id="dienst" name="dienst" required>
                 <option value="">Maak een keuze</option>
                 <option value="Taxivervoer">Taxivervoer</option>
+                <option value="Schipholvervoer">Schipholvervoer</option>
                 <option value="Leerlingenvervoer">Leerlingenvervoer</option>
                 <option value="Zakelijk vervoer">Zakelijk vervoer</option>
                 <option value="Zorgvervoer">Zorgvervoer</option>
@@ -443,11 +452,11 @@
 
           <div class="form-group">
             <label for="opmerkingen">Extra opmerkingen</label>
-            <textarea id="opmerkingen" name="opmerkingen" placeholder="Bijvoorbeeld aantal personen, bagage, retourrit of andere bijzonderheden"></textarea>
+            <textarea id="opmerkingen" name="opmerkingen" placeholder="Bijvoorbeeld aantal personen, bagage, vluchtnummer, retourrit of andere bijzonderheden"></textarea>
           </div>
 
           <button type="submit" class="submit-button" id="submit-button">Verstuur aanvraag</button>
-          <div id="form-status" class="form-status"></div>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
@@ -477,6 +486,9 @@
   </footer>
 
   <script>
+    const typeParam = new URLSearchParams(location.search).get("dienst");
+    const preset = {taxi: "Taxivervoer", schiphol: "Schipholvervoer", zakelijk: "Zakelijk vervoer"};
+    if (Object.hasOwn(preset, typeParam)) document.getElementById("dienst").value = preset[typeParam];
     const form = document.getElementById("booking-form");
     const submitButton = document.getElementById("submit-button");
     const statusMessage = document.getElementById("form-status");

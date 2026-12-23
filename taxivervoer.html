@@ -3,7 +3,62 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taxivervoer | Het Noorden</title>
+  <title>Taxi Amsterdam en omgeving reserveren | Het Noorden</title>
+  <meta name="description" content="Taxi nodig in Amsterdam, Zaandam, Purmerend, Waterland, Haarlem, Amstelveen of Almere? Reserveer bij Het Noorden. Bekijk onze vaste Schipholtarieven." />
+  <link rel="canonical" href="https://www.pvhetnoorden.nl/taxivervoer.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_NL" />
+  <meta property="og:site_name" content="Het Noorden" />
+  <meta property="og:title" content="Taxi Amsterdam en omgeving reserveren | Het Noorden" />
+  <meta property="og:description" content="Taxi nodig in Amsterdam, Zaandam, Purmerend, Waterland, Haarlem, Amstelveen of Almere? Reserveer bij Het Noorden. Bekijk onze vaste Schipholtarieven." />
+  <meta property="og:url" content="https://www.pvhetnoorden.nl/taxivervoer.html" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "name": "Taxivervoer in Amsterdam en omgeving",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://www.pvhetnoorden.nl/#organisatie",
+    "name": "Het Noorden",
+    "telephone": "+31854014408"
+  },
+  "areaServed": [
+    {
+      "@type": "Place",
+      "name": "Amsterdam"
+    },
+    {
+      "@type": "Place",
+      "name": "Zaandam"
+    },
+    {
+      "@type": "Place",
+      "name": "Purmerend"
+    },
+    {
+      "@type": "Place",
+      "name": "Waterland"
+    },
+    {
+      "@type": "Place",
+      "name": "Amstelveen"
+    },
+    {
+      "@type": "Place",
+      "name": "Haarlem"
+    },
+    {
+      "@type": "Place",
+      "name": "Almere"
+    }
+  ],
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://www.pvhetnoorden.nl/boek-direct.html"
+  }
+}
+  </script>
 
   <style>
     * { box-sizing: border-box; }
@@ -36,6 +91,21 @@
     .footer-container { display: grid; grid-template-columns: 1fr 1fr 1fr; max-width: 1100px; margin: 0 auto; padding: 45px 20px; }
 
     .belknop { position: fixed; bottom: 20px; right: 20px; background: #0A3D62; color: white; padding: 15px 20px; border-radius: 50px; text-decoration: none; font-weight: 700; }
+  
+    .container a:not(.cta-button) { color: #0A3D62; }
+    .hero-content .cta-button { margin: 20px 5px 0; }
+    .cta-box h2 { color: white; margin-top: 0; }
+    .cta-box p { color: white; }
+    .route-links { display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 0; list-style: none; }
+    .route-links a { font-weight: 700; }
+    .footer-container a { color: #0A3D62; }
+    .details-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 24px 0; }
+    .details-grid article { background: #f9fafb; padding: 22px; border: 1px solid #e5e7eb; border-radius: 12px; }
+    .details-grid h3 { margin-top: 0; color: #0A3D62; }
+    details { border-bottom: 1px solid #e5e7eb; padding: 18px 0; }
+    summary { font-weight: bold; color: #0A3D62; cursor: pointer; }
+    @media (max-width: 900px) { .header-container { grid-template-columns: 1fr; gap: 12px; padding: 12px 16px; justify-items: center; } .logo img { height: 58px; } nav { gap: 14px; } nav a { font-size: 15px; } .header-phone a { font-size: 18px; } .hero-content h1 { font-size: clamp(32px, 6vw, 52px); } .hero-content p { font-size: 20px; } .hero { min-height: 340px; } }
+    @media (max-width: 600px) { header { position: static; } .container { padding: 32px 18px; } h2 { font-size: 26px; } .tarieven-lijst, .details-grid, .footer-container { grid-template-columns: 1fr; } .tarieven-box { padding: 16px; } .footer-container { gap: 10px; text-align: center; padding-bottom: 95px; } .belknop { bottom: 12px; right: 12px; } }
   </style>
 </head>
 <body>
@@ -43,10 +113,11 @@
 <header>
   <div class="header-container">
     <div class="logo">
-      <img src="hero-logo.png" alt="Logo Het Noorden">
+      <a href="index.html"><img src="hero-logo.png" alt="Logo Het Noorden"></a>
     </div>
     <nav>
-      <a href="index.html">Diensten</a>
+      <a href="index.html#diensten">Diensten</a>
+      <a href="taxi-schiphol.html">Schiphol</a>
       <a href="over-ons.html">Over ons</a>
       <a href="contact.html">Contact</a>
     </nav>
@@ -58,17 +129,19 @@
 
 <section class="hero">
   <div class="hero-content">
-    <h1>Taxivervoer</h1>
-    <p>Betrouwbaar, comfortabel en verzorgd vervoer voor al uw ritten in de regio</p>
+    <h1>Taxi in Amsterdam en omgeving</h1>
+    <p>Particuliere en zakelijke ritten op afspraak</p>
+    <a class="cta-button" href="boek-direct.html">Taxi reserveren</a>
   </div>
 </section>
 
-<div class="container">
-  <h2>Voor al uw ritten in de regio</h2>
-  <p>Boek uw taxi eenvoudig bij Het Noorden voor ritten in Zaandam, Amsterdam, Almere, Amstelveen, Haarlem, Purmerend en Waterland.</p>
-
-  <h2>Vaste tarieven Schiphol</h2>
-  <div class="tarieven-box">
+<main class="container">
+<h2>Uw taxi vooraf regelen</h2>
+<p>Een taxi naar uw werk, familie, een hotel of het station? Bij Het Noorden vraagt u uw rit online of telefonisch aan. Geef uw ophaaladres, bestemming, datum en tijd door. Wij nemen contact met u op om uw rit en de afspraken te bevestigen.</p>
+<div class="details-grid"><article><h3>Taxi Amsterdam Noord</h3><p>Voor ritten binnen Noord en naar andere stadsdelen, inclusief stations, hotels en Schiphol.</p><a href="taxi-amsterdam-noord.html">Meer over taxi in Amsterdam Noord</a></article><article><h3>Schipholvervoer</h3><p>Reis met uw koffers rechtstreeks naar de luchthaven. Bekijk vaste tarieven per vertrekplaats en vraag ook uw terugrit aan.</p><a href="taxi-schiphol.html">Bekijk Schipholtarieven</a></article></div>
+<h2>Onze regio</h2><p>Naast Amsterdam rijden wij op afspraak in Zaandam en de Zaanstreek, Purmerend, Waterland, Amstelveen, Haarlem en Almere. Voor een rit buiten deze plaatsen kunt u contact opnemen voor de mogelijkheden.</p>
+<h2>Personenwagen of taxibus</h2><p>Vermeld het aantal reizigers en de bagage bij uw aanvraag, zodat wij kunnen afstemmen welk voertuig geschikt is. Voor een gezelschap of gezin kunt u een taxibus aanvragen.</p>
+<h2>Vaste tarieven naar Schiphol</h2><div class="tarieven-box">
     <div class="tarieven-lijst">
       <div class="tarief-item"><span>Amsterdam</span><strong>€55</strong></div>
       <div class="tarief-item"><span>Amstelveen</span><strong>€40</strong></div>
@@ -78,20 +151,17 @@
       <div class="tarief-item"><span>Almere Stad</span><strong>€75</strong></div>
       <div class="tarief-item"><span>Almere buiten stad</span><strong>€85</strong></div>
     </div>
-    <p><strong>Bus toeslag:</strong> + €15</p>
+    <p><strong>Taxibus toeslag:</strong> + €15</p>
   </div>
-
-  <div class="cta-box">
-    <h3>Direct uw rit reserveren?</h3>
-   <a href="boek-direct.html" class="cta-button">Boek nu uw rit</a>
-  </div>
-</div>
+<p>Bekijk de <a href="taxi-schiphol.html">Schipholpagina</a> voor meer informatie over heen- en terugritten.</p>
+<div class="cta-box"><h2>Direct uw taxi aanvragen?</h2><p>Vertel ons waar en wanneer u opgehaald wilt worden. Wij bevestigen uw rit.</p><a href="boek-direct.html" class="cta-button">Rit aanvragen</a> <a href="tel:+31854014408" class="cta-button">Bel 085-4014408</a></div>
+</main>
 
 <footer>
   <div class="footer-container">
     <div><h3>Het Noorden</h3><p>Vervoer zoals het hoort</p></div>
-    <div><h3>Diensten</h3><p>Taxivervoer</p></div>
-    <div><h3>Contact</h3><p>085-4014408</p></div>
+    <div><h3>Diensten</h3><p><a href="taxivervoer.html">Taxivervoer</a></p><p><a href="taxi-amsterdam-noord.html">Taxi Amsterdam Noord</a></p><p><a href="taxi-schiphol.html">Schipholvervoer</a></p><p><a href="zakelijk-vervoer.html">Zakelijk vervoer</a></p></div>
+    <div><h3>Contact</h3><p><a href="tel:+31854014408">085-4014408</a></p><p><a href="contact.html">Contact opnemen</a></p></div>
   </div>
 </footer>
 
