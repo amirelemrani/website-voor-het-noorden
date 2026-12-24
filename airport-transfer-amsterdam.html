@@ -67,7 +67,46 @@
     }
   
 .lang-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:12px}.lang-links a{color:#0a3d62;font-weight:bold}.details-grid article{background:#e4f2fc}.booking{background:#e4f2fc;border-radius:14px;padding:24px;margin-top:35px}.booking form{display:grid;grid-template-columns:1fr;gap:8px;max-width:680px;margin:auto}.booking input,.booking textarea{font:inherit;padding:12px;border:1px solid #91b5ca;border-radius:7px;min-width:0;width:100%}.booking button{background:#0a3d62;color:white;border:0;border-radius:8px;font:inherit;font-weight:bold;padding:14px;cursor:pointer}.booking label{font-weight:bold;margin-top:8px}.booking .trap{display:none}.booking button:disabled{opacity:.6}.header-container{grid-template-columns:auto 1fr auto}.tarief-item strong{white-space:nowrap;margin-inline-start:12px}.footer-container{grid-template-columns:1fr 1fr} @media(max-width:900px){.header-container{grid-template-columns:1fr}}@media(max-width:600px){.footer-container{grid-template-columns:1fr}.booking{padding:16px}}
-</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script></head><body>
+</style><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
+<style id="mobile-layout-polish">
+/* Compact mobile navigation: phone stays available without covering the page. */
+@media (max-width: 767px) {
+  header { position: sticky; top: 0; z-index: 1000; }
+  header .header-container {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "logo phone" "nav nav";
+    align-items: center; justify-items: stretch;
+    text-align: start; gap: 2px 12px; padding: 6px 14px;
+  }
+  header .logo { grid-area: logo; justify-self: start; min-width: 0; }
+  header .logo a { display: block; }
+  header .logo img { display: block; width: auto; height: 52px; max-width: 100%; object-fit: contain; }
+  header .header-phone { grid-area: phone; justify-self: end; padding: 0; min-width: 0; }
+  header .header-phone a {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 44px; padding: 8px 12px; border-radius: 8px;
+    background: #0a3d62; color: #fff; font-size: 15px;
+    white-space: nowrap; direction: ltr; text-decoration: none;
+  }
+  header nav {
+    grid-area: nav; display: flex; flex-wrap: wrap; justify-content: center;
+    width: 100%; gap: 0 12px; padding: 0;
+  }
+  header nav a {
+    display: inline-flex; align-items: center; min-height: 40px;
+    padding: 3px 2px; font-size: 14px; white-space: nowrap;
+  }
+  header nav.lang-links { gap: 0 9px; }
+  .belknop { display: none !important; }
+  html { scroll-padding-top: 156px; }
+}
+@media (max-width: 360px) {
+  header nav { gap: 0 7px; }
+  header nav a { font-size: 13px; }
+  header .header-phone a { font-size: 14px; padding: 8px 10px; }
+}
+</style>
+</head><body>
 <header><div class="header-container"><div class="logo"><a href="index.html"><img src="hero-logo.png" alt="Het Noorden"></a></div><nav class="lang-links"><a lang="nl" href="taxi-schiphol.html"><span aria-hidden="true" style="font-size:1.15em">🇳🇱</span> Nederlands</a><a lang="en" href="airport-transfer-amsterdam.html"><span aria-hidden="true" style="font-size:1.15em">🇬🇧</span> English</a> <a lang="fr" href="taxi-aeroport-schiphol.html"><span aria-hidden="true" style="font-size:1.15em">🇫🇷</span> Français</a> <a lang="es" href="taxi-aeropuerto-schiphol.html"><span aria-hidden="true" style="font-size:1.15em">🇪🇸</span> Español</a> <a lang="ar" href="taxi-schiphol-ar.html"><span aria-hidden="true" style="font-size:1.15em">🇸🇦</span> العربية</a></nav><div class="header-phone"><a dir="ltr" href="tel:+31854014408">+31 85 401 4408</a></div></div></header>
 <section class="hero"><div class="hero-content"><h1>Amsterdam Airport Taxi & Schiphol Transfers</h1><p>Private airport transfers to Amsterdam, Purmerend, Zaandam, Waterland, Volendam and the surrounding region.</p><a class="cta-button" href="#booking">Request a transfer</a></div></section><main class="container"><div class="details-grid"><article><h2>Taxi to Schiphol</h2><p>Your driver arrives ahead of the agreed departure time, calls before arrival and helps with your luggage. Fixed fares for the routes below, with no night surcharge.</p></article><article><h2>Taxi from Schiphol</h2><p>We track your flight and arrange a meeting point in advance. Your driver is ready while you clear passport control and collect your luggage. The first 60 minutes after actual landing are included. Your fare is quoted in advance on request, with no night surcharge.</p></article></div><h2>Fixed fares to Schiphol</h2><div class="tarieven-box"><div class="tarieven-lijst"><div class="tarief-item"><span>Amsterdam</span><strong dir="ltr">€55</strong></div><div class="tarief-item"><span>Amstelveen</span><strong dir="ltr">€40</strong></div><div class="tarief-item"><span>Haarlem</span><strong dir="ltr">€65</strong></div><div class="tarief-item"><span>Zaandam</span><strong dir="ltr">€75</strong></div><div class="tarief-item"><span>Purmerend</span><strong dir="ltr">€85</strong></div><div class="tarief-item"><span>Almere Stad</span><strong dir="ltr">€75</strong></div><div class="tarief-item"><span>Almere (outside city)</span><strong dir="ltr">€85</strong></div></div><p>One-way fares to the airport. Minivan surcharge: €15 on the listed fares. Other departure points and transfers from Schiphol are quoted on request.</p></div>
 <section class="cta-box" id="booking"><h2>Request your airport taxi</h2><p>Send your details. We will confirm availability, fare and pickup arrangements before your booking is final.</p><p>Our booking form is currently in Dutch. You can also call us to request a transfer.</p><a class="cta-button" href="boek-direct.html?dienst=schiphol">Request a transfer</a> <a class="cta-button" href="tel:+31854014408">Call us</a></section></main>

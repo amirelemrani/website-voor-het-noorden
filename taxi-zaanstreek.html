@@ -127,6 +127,45 @@
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
+
+<style id="mobile-layout-polish">
+/* Compact mobile navigation: phone stays available without covering the page. */
+@media (max-width: 767px) {
+  header { position: sticky; top: 0; z-index: 1000; }
+  header .header-container {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "logo phone" "nav nav";
+    align-items: center; justify-items: stretch;
+    text-align: start; gap: 2px 12px; padding: 6px 14px;
+  }
+  header .logo { grid-area: logo; justify-self: start; min-width: 0; }
+  header .logo a { display: block; }
+  header .logo img { display: block; width: auto; height: 52px; max-width: 100%; object-fit: contain; }
+  header .header-phone { grid-area: phone; justify-self: end; padding: 0; min-width: 0; }
+  header .header-phone a {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 44px; padding: 8px 12px; border-radius: 8px;
+    background: #0a3d62; color: #fff; font-size: 15px;
+    white-space: nowrap; direction: ltr; text-decoration: none;
+  }
+  header nav {
+    grid-area: nav; display: flex; flex-wrap: wrap; justify-content: center;
+    width: 100%; gap: 0 12px; padding: 0;
+  }
+  header nav a {
+    display: inline-flex; align-items: center; min-height: 40px;
+    padding: 3px 2px; font-size: 14px; white-space: nowrap;
+  }
+  header nav.lang-links { gap: 0 9px; }
+  .belknop { display: none !important; }
+  html { scroll-padding-top: 156px; }
+}
+@media (max-width: 360px) {
+  header nav { gap: 0 7px; }
+  header nav a { font-size: 13px; }
+  header .header-phone a { font-size: 14px; padding: 8px 10px; }
+}
+</style>
 </head>
 <body>
 
